@@ -1,0 +1,45 @@
+figure,series,abscissa,value
+cap,CD,1,-1503/49000
+cap,CD,1748/245,0
+cap,CD,45/2,7529/98000
+cap,CD,7072/147,0
+cap,CD,60,-437/12250
+cap,CD,100,-437/12250
+risk,P,0,2213/9800
+risk,P,3789/25937,1731553/5187400
+risk,P,3589/15349,1223797/3069800
+risk,P,7/20,11871/24500
+risk,K,0,12641/39200
+risk,K,3789/25937,1731553/5187400
+risk,K,3589/15349,52279/153490
+risk,K,7/20,274093/784000
+risk,C,0,5189/14700
+risk,C,3789/25937,1343219/3890550
+risk,C,3589/15349,52279/153490
+risk,C,7/20,98327/294000
+risk,D,0,30733/117600
+risk,D,3789/25937,5337017/15562200
+risk,D,3589/15349,150407/383725
+risk,D,7/20,1074553/2352000
+risk,M,0,4883/16800
+risk,M,3789/25937,694517/1945275
+risk,M,3589/15349,1218381/3069800
+risk,M,7/20,151091/336000
+agreement,weights_grid,Full order,239/3876
+agreement,weights_grid,K first,269/1292
+agreement,weights_grid,Pairwise,7857/12920
+agreement,weights_sample,Full order,117/2048
+agreement,weights_sample,K first,93/512
+agreement,weights_sample,Pairwise,12083/20480
+agreement,mix_grid,Full order,2155/3876
+agreement,mix_grid,K first,1
+agreement,mix_grid,Pairwise,18391/19380
+agreement,mix_sample,Full order,8521/16384
+agreement,mix_sample,K first,16353/16384
+agreement,mix_sample,Pairwise,30829/32768
+agreement,joint_grid,Full order,345683/5007792
+agreement,joint_grid,K first,2932909/15023376
+agreement,joint_grid,Pairwise,10381119/16692640
+agreement,joint_sample,Full order,117/2048
+agreement,joint_sample,K first,689/4096
+agreement,joint_sample,Pairwise,98583/163840

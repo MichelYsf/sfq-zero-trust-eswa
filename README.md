@@ -4,7 +4,11 @@
 
 This repository contains a simplified Monte Carlo model for comparing identity policies. The model combines sign-in latency, the failure rate, additional prompts, helpdesk workload and a scenario-based measure of risk.
 
-## What this implementation measures
+## Separate sensitivity experiment
+
+[Code, inputs and checked results](sfq-sensitivity/) for a corrected cost formulation are available with [reproduction instructions](sfq-sensitivity/README.md). This experiment uses hypothetical policy profiles. It tests how assumptions affect rankings and provides no field validation of v1.
+
+## What the original implementation measures
 
 **The default configuration does not reproduce Table 1 of v1.** The scripts can be used to inspect the public model. The original run records would be needed to establish the source of the manuscript values. The [earlier repository snapshot](https://github.com/MichelYsf/sfq-zero-trust-eswa/tree/fe518e194e8d16ca532046b2e426edb77ca5fa07) remains available.
 
@@ -14,7 +18,7 @@ This repository contains a simplified Monte Carlo model for comparing identity p
 - Each policy has 2,000 draws by default. The simulator combines scenarios before sampling. The displayed lower and upper bounds are empirical draw percentiles, despite the “CI” label. They do not give a bootstrap confidence interval for the mean.
 - The default generator is unseeded. Save the draw file and the commit identifier when comparing runs. The repository contains no individual deployment records.
 
-## Run the public model
+## Run the original model
 
 Use Python 3.9 or later in a clean environment. From the directory where you want to clone the project, run
 

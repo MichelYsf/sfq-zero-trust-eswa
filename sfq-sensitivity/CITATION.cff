@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Cite this analysis with the exact Git commit used."
+title: "SFQ sensitivity analysis"
+type: software
+authors:
+  - family-names: Youssef
+    given-names: Michel A.
+    orcid: "https://orcid.org/0009-0000-0664-8228"
+repository-code: "https://github.com/MichelYsf/sfq-zero-trust-eswa"
+url: "https://github.com/MichelYsf/sfq-zero-trust-eswa/tree/main/sfq-sensitivity"
+license: MIT

@@ -1,0 +1,361 @@
+mode,order,status,coefficients,margin
+weights,CDKMP,excluded,1179 1474 0 0,6/2653
+weights,CDKPM,excluded,1179 1474 0 0,6/2653
+weights,CDMKP,excluded,251 0 555 0,237/161200
+weights,CDMPK,excluded,0 0 506 255,5/761
+weights,CDPKM,excluded,2053 1453 2404 0,1/5910
+weights,CDPMK,excluded,251 0 0 555,237/161200
+weights,CKDMP,possible,343 0 0 0 100,3/443
+weights,CKDPM,possible,0 9 0 0 1,1/2000
+weights,CKMDP,possible,0 0 0 0 1,3/40
+weights,CKMPD,possible,0 0 0 49 13,3/2480
+weights,CKPDM,possible,0 49 0 0 5,1/5400
+weights,CKPMD,possible,0 117 0 35 21,11/34600
+weights,CMDKP,excluded,0 524 115 0,27/14200
+weights,CMDPK,excluded,0 128 0 17,1/29000
+weights,CMKDP,excluded,251 353 0 0,1/302
+weights,CMKPD,excluded,251 353 0 0,1/302
+weights,CMPDK,excluded,0 151 0 85,31/2950
+weights,CMPKD,excluded,0 506 255 0,5/761
+weights,CPDKM,excluded,4716 0 7517 0,21/12233
+weights,CPDMK,excluded,251 0 0 608,7/859
+weights,CPKDM,excluded,253 304 0 0,1/557
+weights,CPKMD,excluded,253 304 0 0,1/557
+weights,CPMDK,excluded,4716 0 0 7517,21/12233
+weights,CPMKD,excluded,251 0 608 0,7/859
+weights,DCKMP,excluded,295 1474 0 0,6/1769
+weights,DCKPM,excluded,295 1474 0 0,6/1769
+weights,DCMKP,excluded,0 251 353 0,1/302
+weights,DCMPK,excluded,17 0 37 0,1/108
+weights,DCPKM,excluded,0 253 304 0,1/557
+weights,DCPMK,excluded,0 251 0 608,7/859
+weights,DKCMP,excluded,85 0 0 151,31/2950
+weights,DKCPM,excluded,7517 0 4716 0,21/12233
+weights,DKMCP,excluded,7517 0 0 4716,21/12233
+weights,DKMPC,excluded,85 0 151 0,31/2950
+weights,DKPCM,possible,1379 0 0 0 200,3/11053
+weights,DKPMC,excluded,0 353 0 506,47/34360
+weights,DMCKP,excluded,0 102 353 0,2/455
+weights,DMCPK,excluded,0 608 353 0,49/9610
+weights,DMKCP,excluded,0 608 0 251,7/859
+weights,DMKPC,excluded,0 506 251 0,5/757
+weights,DMPCK,excluded,0 608 255 0,49/8630
+weights,DMPKC,excluded,0 506 255 0,5/761
+weights,DPCKM,excluded,0 51 304 0,1/355
+weights,DPCMK,excluded,3681 0 0 1621,51/10604
+weights,DPKCM,possible,3479 0 0 0 500,3/7958
+weights,DPKMC,excluded,4861 0 0 1621,33/12964
+weights,DPMCK,excluded,4861 0 1621 0,33/12964
+weights,DPMKC,excluded,3681 0 1621 0,51/10604
+weights,KCDMP,possible,0 0 8 0 5,1/390
+weights,KCDPM,possible,1519 0 0 0 250,21/7076
+weights,KCMDP,possible,1372 0 0 2625 925,9/39376
+weights,KCMPD,possible,0 0 0 64 15,1/790
+weights,KCPDM,possible,0 153 0 0 10,53/16300
+weights,KCPMD,possible,0 0 0 153 25,69/35600
+weights,KDCMP,excluded,0 17 0 37,1/108
+weights,KDCPM,possible,3871 0 0 0 600,4/4471
+weights,KDMCP,excluded,0 0 608 353,49/9610
+weights,KDMPC,excluded,0 0 608 255,49/8630
+weights,KDPCM,possible,539 0 0 0 80,3/3095
+weights,KDPMC,excluded,0 4861 0 1621,33/12964
+weights,KMCDP,excluded,0 109 92 0,7/20100
+weights,KMCPD,excluded,0 608 353 0,49/9610
+weights,KMDCP,excluded,0 109 17 0,1/1800
+weights,KMDPC,excluded,0 1202 1212 505,10/2919
+weights,KMPCD,excluded,0 608 255 0,49/8630
+weights,KMPDC,excluded,0 37 0 17,1/108
+weights,KPCDM,possible,0 123 0 0 7,53/26000
+weights,KPCMD,possible,0 0 0 246 35,33/56200
+weights,KPDCM,possible,0 0 213 0 80,1/293
+weights,KPDMC,excluded,353 0 0 506,47/34360
+weights,KPMCD,excluded,353 0 506 0,47/34360
+weights,KPMDC,excluded,0 0 109 17,1/1800
+weights,MCDKP,excluded,109 92 0 0,7/20100
+weights,MCDPK,excluded,109 92 0 0,7/20100
+weights,MCKDP,excluded,102 353 0 0,2/455
+weights,MCKPD,excluded,102 353 0 0,2/455
+weights,MCPDK,excluded,608 353 0 0,49/9610
+weights,MCPKD,excluded,608 353 0 0,49/9610
+weights,MDCKP,excluded,109 17 0 0,1/1800
+weights,MDCPK,excluded,109 17 0 0,1/1800
+weights,MDKCP,excluded,524 115 0 0,27/14200
+weights,MDKPC,excluded,524 115 0 0,27/14200
+weights,MDPCK,excluded,0 0 51 304,1/355
+weights,MDPKC,excluded,128 0 17 0,1/29000
+weights,MKCDP,excluded,555 0 251 0,237/161200
+weights,MKCPD,excluded,608 0 251 0,7/859
+weights,MKDCP,excluded,524 409 0 0,81/62200
+weights,MKDPC,excluded,524 409 0 0,81/62200
+weights,MKPCD,excluded,506 251 0 0,5/757
+weights,MKPDC,excluded,506 251 0 0,5/757
+weights,MPCDK,excluded,608 255 0 0,49/8630
+weights,MPCKD,excluded,608 255 0 0,49/8630
+weights,MPDCK,excluded,37 0 17 0,1/108
+weights,MPDKC,excluded,151 0 85 0,31/2950
+weights,MPKCD,excluded,506 255 0 0,5/761
+weights,MPKDC,excluded,506 255 0 0,5/761
+weights,PCDKM,excluded,0 1179 1474 0,6/2653
+weights,PCDMK,excluded,0 251 0 555,237/161200
+weights,PCKDM,excluded,51 304 0 0,1/355
+weights,PCKMD,excluded,51 304 0 0,1/355
+weights,PCMDK,excluded,0 0 524 115,27/14200
+weights,PCMKD,excluded,0 251 353 0,1/302
+weights,PDCKM,excluded,0 295 1474 0,6/1769
+weights,PDCMK,excluded,0 0 251 353,1/302
+weights,PDKCM,possible,413 0 0 0 50,33/12964
+weights,PDKMC,possible,0 0 33 0 8,14/1025
+weights,PDMCK,excluded,0 0 102 353,2/455
+weights,PDMKC,possible,1 0 0 0 0,1/49
+weights,PKCDM,possible,0 217 0 0 11,59/45600
+weights,PKCMD,excluded,17 0 0 128,1/29000
+weights,PKDCM,possible,0 197 0 0 9,49/41200
+weights,PKDMC,possible,0 0 0 197 22,1/3650
+weights,PKMCD,excluded,0 0 109 92,7/20100
+weights,PKMDC,excluded,17 0 128 0,1/29000
+weights,PMCDK,excluded,0 109 92 0,7/20100
+weights,PMCKD,excluded,0 102 353 0,2/455
+weights,PMDCK,excluded,0 109 17 0,1/1800
+weights,PMDKC,excluded,0 524 115 0,27/14200
+weights,PMKCD,excluded,0 555 0 251,237/161200
+weights,PMKDC,excluded,0 524 409 0,81/62200
+mix,CDKMP,excluded,1 1 0 0,649/294000
+mix,CDKPM,excluded,1 1 0 0,649/294000
+mix,CDMKP,excluded,0 0 1 0,1069/73500
+mix,CDMPK,excluded,0 0 1 1,1069/147000
+mix,CDPKM,excluded,0 3 5 0,57/24500
+mix,CDPMK,excluded,0 0 0 1,1069/73500
+mix,CKDMP,excluded,1 0 0 0,649/147000
+mix,CKDPM,excluded,1 0 0 0,649/147000
+mix,CKMDP,excluded,1 0 0 0,649/147000
+mix,CKMPD,excluded,1 0 0 0,649/147000
+mix,CKPDM,excluded,1 0 0 0,649/147000
+mix,CKPMD,excluded,1 0 0 0,649/147000
+mix,CMDKP,excluded,0 1 1 0,1069/147000
+mix,CMDPK,excluded,0 3 0 1,149/196000
+mix,CMKDP,excluded,0 1 0 0,1069/73500
+mix,CMKPD,excluded,0 1 0 0,1069/73500
+mix,CMPDK,excluded,0 1 0 2,59/12600
+mix,CMPKD,excluded,0 1 1 0,1069/147000
+mix,CPDKM,excluded,0 2 5 0,114/42875
+mix,CPDMK,excluded,0 0 0 1,1069/73500
+mix,CPKDM,excluded,1 1 0 0,649/294000
+mix,CPKMD,excluded,1 1 0 0,649/294000
+mix,CPMDK,excluded,0 0 1 1,1069/147000
+mix,CPMKD,excluded,0 0 1 0,1069/73500
+mix,DCKMP,excluded,0 1 0 0,649/147000
+mix,DCKPM,excluded,0 1 0 0,649/147000
+mix,DCMKP,excluded,0 0 1 0,1069/73500
+mix,DCMPK,excluded,2 0 1 0,767/441000
+mix,DCPKM,excluded,3 0 2 0,263/245000
+mix,DCPMK,excluded,0 0 0 1,1069/73500
+mix,DKCMP,excluded,2 0 0 1,59/12600
+mix,DKCPM,possible,0 0 0 1 0,649/147000
+mix,DKMCP,excluded,0 0 1 0,1489/147000
+mix,DKMPC,excluded,2 0 1 0,59/12600
+mix,DKPCM,excluded,3 0 2 0,719/367500
+mix,DKPMC,excluded,0 0 0 1,1489/147000
+mix,DMCKP,excluded,0 1 0 0,1489/147000
+mix,DMCPK,excluded,0 1 0 0,1489/147000
+mix,DMKCP,excluded,0 1 0 0,1069/73500
+mix,DMKPC,excluded,0 1 0 0,1069/73500
+mix,DMPCK,excluded,0 0 0 1,649/147000
+mix,DMPKC,excluded,0 1 1 0,1069/147000
+mix,DPCKM,excluded,0 0 1 0,649/147000
+mix,DPCMK,excluded,0 0 0 1,1069/73500
+mix,DPKCM,excluded,3 5 0 0,57/24500
+mix,DPKMC,excluded,0 0 0 1,1489/147000
+mix,DPMCK,excluded,0 0 1 0,1489/147000
+mix,DPMKC,excluded,0 0 1 0,1069/73500
+mix,KCDMP,possible,2893 0 0 1027 0,649/147000
+mix,KCDPM,possible,0 0 0 0 1,233/147000
+mix,KCMDP,possible,1 0 0 0 0,233/147000
+mix,KCMPD,possible,11 24 0 0 0,649/147000
+mix,KCPDM,possible,0 0 1583 0 475,649/147000
+mix,KCPMD,possible,0 1 0 0 0,11/5880
+mix,KDCMP,excluded,0 2 0 1,767/441000
+mix,KDCPM,possible,467 0 0 2053 0,649/294000
+mix,KDMCP,excluded,0 0 1 0,1489/147000
+mix,KDMPC,excluded,0 0 1 1,1489/294000
+mix,KDPCM,possible,0 0 7327 4433 0,509/1176000
+mix,KDPMC,excluded,0 0 0 1,1489/147000
+mix,KMCDP,excluded,0 1 0 0,1489/147000
+mix,KMCPD,excluded,0 1 0 0,1489/147000
+mix,KMDCP,excluded,0 1 1 0,1489/294000
+mix,KMDPC,excluded,0 9 13 11,20777/4851000
+mix,KMPCD,excluded,0 1 1 0,1489/294000
+mix,KMPDC,excluded,0 1 0 2,767/441000
+mix,KPCDM,possible,2803 0 14837 0 0,1/3600
+mix,KPCMD,possible,1117 0 4763 0 0,101/294000
+mix,KPDCM,possible,0 0 3301 1844 0,509/1029000
+mix,KPDMC,excluded,0 0 0 1,1489/147000
+mix,KPMCD,excluded,0 0 1 0,1489/147000
+mix,KPMDC,excluded,0 0 1 1,1489/294000
+mix,MCDKP,excluded,1 0 0 0,1489/147000
+mix,MCDPK,excluded,1 0 0 0,1489/147000
+mix,MCKDP,excluded,1 0 0 0,1489/147000
+mix,MCKPD,excluded,1 0 0 0,1489/147000
+mix,MCPDK,excluded,1 0 0 0,1489/147000
+mix,MCPKD,excluded,1 0 0 0,1489/147000
+mix,MDCKP,excluded,0 0 1 0,649/147000
+mix,MDCPK,excluded,1 1 0 0,1489/294000
+mix,MDKCP,excluded,1 1 0 0,1069/147000
+mix,MDKPC,excluded,1 1 0 0,1069/147000
+mix,MDPCK,excluded,0 0 0 1,649/147000
+mix,MDPKC,excluded,3 0 1 0,149/196000
+mix,MKCDP,excluded,1 0 0 0,1069/73500
+mix,MKCPD,excluded,1 0 0 0,1069/73500
+mix,MKDCP,excluded,1 0 0 0,1069/73500
+mix,MKDPC,excluded,1 0 0 0,1069/73500
+mix,MKPCD,excluded,1 0 0 0,1069/73500
+mix,MKPDC,excluded,1 0 0 0,1069/73500
+mix,MPCDK,excluded,1 1 0 0,1489/294000
+mix,MPCKD,excluded,0 0 1 0,649/147000
+mix,MPDCK,excluded,0 0 0 1,649/147000
+mix,MPDKC,excluded,1 0 2 0,59/12600
+mix,MPKCD,excluded,1 1 0 0,1069/147000
+mix,MPKDC,excluded,1 1 0 0,1069/147000
+mix,PCDKM,excluded,2 0 3 0,719/367500
+mix,PCDMK,excluded,0 0 0 1,1069/73500
+mix,PCKDM,excluded,0 1 0 0,649/147000
+mix,PCKMD,excluded,0 1 0 0,649/147000
+mix,PCMDK,excluded,2 0 0 3,719/367500
+mix,PCMKD,excluded,0 0 1 0,1069/73500
+mix,PDCKM,excluded,0 0 1 0,649/147000
+mix,PDCMK,excluded,0 0 0 1,1069/73500
+mix,PDKCM,excluded,2 5 0 0,114/42875
+mix,PDKMC,excluded,0 0 0 1,1489/147000
+mix,PDMCK,excluded,0 0 1 0,1489/147000
+mix,PDMKC,excluded,0 0 1 0,1069/73500
+mix,PKCDM,possible,0 0 1 0 0,127/36750
+mix,PKCMD,excluded,1 0 0 3,149/196000
+mix,PKDCM,excluded,2 0 3 0,263/245000
+mix,PKDMC,excluded,0 0 0 1,1489/147000
+mix,PKMCD,excluded,0 0 1 0,1489/147000
+mix,PKMDC,excluded,1 0 3 0,149/196000
+mix,PMCDK,excluded,0 1 0 0,1489/147000
+mix,PMCKD,excluded,0 1 0 0,1489/147000
+mix,PMDCK,excluded,0 0 0 1,649/147000
+mix,PMDKC,excluded,0 1 1 0,1069/147000
+mix,PMKCD,excluded,0 1 0 0,1069/73500
+mix,PMKDC,excluded,0 1 0 0,1069/73500
+joint,CDKMP,excluded,0 393 0 550,4/943
+joint,CDKPM,possible,7 0 0 0 0 0 0 2 0,1/315
+joint,CDMKP,excluded,251 0 555 0,237/161200
+joint,CDMPK,excluded,0 0 239 131,3/740
+joint,CDPKM,possible,1372 0 0 0 0 0 240 55 0,1/3334
+joint,CDPMK,excluded,251 0 0 555,237/161200
+joint,CKDMP,possible,0 0 0 0 0 0 0 1 0,1/10
+joint,CKDPM,possible,49 0 0 0 0 0 0 20 0,1/138
+joint,CKMDP,possible,0 0 0 0 1 0 0 0 0,1/10
+joint,CKMPD,possible,0 0 0 2 0 0 1 0 0,1/100
+joint,CKPDM,possible,49 0 0 0 0 0 12 0 0,1/305
+joint,CKPMD,possible,0 50 0 0 0 0 7 0 0,1/285
+joint,CMDKP,excluded,808 1759 1414 0,59/39810
+joint,CMDPK,excluded,0 949 622 444,107/201500
+joint,CMKDP,excluded,113 172 0 0,1/570
+joint,CMKPD,excluded,113 172 0 0,1/570
+joint,CMPDK,excluded,0 550 0 393,4/943
+joint,CMPKD,excluded,0 239 131 0,3/740
+joint,CPDKM,possible,539 0 0 0 0 0 96 20 0,1/3275
+joint,CPDMK,excluded,324 0 0 835,15/2318
+joint,CPKDM,possible,196 0 0 0 0 0 45 0 0,1/964
+joint,CPKMD,possible,2107 0 0 1400 0 0 790 0 0,1/8594
+joint,CPMDK,excluded,202 0 751 606,13/15590
+joint,CPMKD,excluded,324 0 835 0,15/2318
+joint,DCKMP,excluded,393 0 0 668,2/1061
+joint,DCKPM,possible,98 0 0 0 0 0 0 25 0,1/246
+joint,DCMKP,excluded,0 113 172 0,1/570
+joint,DCMPK,excluded,393 0 668 0,2/1061
+joint,DCPKM,possible,2107 0 0 0 0 0 360 90 0,1/2557
+joint,DCPMK,excluded,0 324 0 835,15/2318
+joint,DKCMP,excluded,393 0 0 550,4/943
+joint,DKCPM,possible,0 160 0 0 0 0 0 11 0,1/855
+joint,DKMCP,excluded,0 0 835 442,49/25540
+joint,DKMPC,excluded,393 0 550 0,4/943
+joint,DKPCM,possible,0 140 0 0 0 0 0 9 0,1/745
+joint,DKPMC,excluded,690 938 0 663,1/4582
+joint,DMCKP,excluded,0 59 172 0,1/462
+joint,DMCPK,excluded,0 835 442 0,49/25540
+joint,DMKCP,excluded,0 835 0 324,15/2318
+joint,DMKPC,excluded,0 239 108 0,3/694
+joint,DMPCK,excluded,0 835 393 0,49/24560
+joint,DMPKC,excluded,0 239 131 0,3/740
+joint,DPCKM,possible,1421 0 0 0 0 0 240 60 0,1/1721
+joint,DPCMK,excluded,0 0 113 172,1/570
+joint,DPKCM,possible,196 0 0 0 0 0 0 25 0,3/442
+joint,DPKMC,possible,56 0 0 0 0 0 0 5 0,2/427
+joint,DPMCK,excluded,0 0 59 172,1/462
+joint,DPMKC,possible,343 0 0 0 0 0 0 25 0,1/736
+joint,KCDMP,possible,539 0 0 0 80 0 0 0 0,1/1238
+joint,KCDPM,possible,0 80 0 0 0 0 0 7 0,1/870
+joint,KCMDP,possible,147 0 0 0 25 0 0 0 0,1/344
+joint,KCMPD,possible,0 0 5 0 2 0 0 0 0,1/210
+joint,KCPDM,possible,49 0 0 0 0 8 0 0 0,1/285
+joint,KCPMD,possible,0 17 0 0 1 0 0 0 0,1/600
+joint,KDCMP,excluded,0 393 0 668,2/1061
+joint,KDCPM,possible,0 25 0 0 0 0 0 2 0,1/1080
+joint,KDMCP,excluded,0 0 835 442,49/25540
+joint,KDMPC,excluded,0 0 835 393,49/24560
+joint,KDPCM,possible,1323 0 0 0 160 0 0 20 0,1/501
+joint,KDPMC,excluded,248 938 0 663,1/3698
+joint,KMCDP,excluded,0 1670 883 888,5/3441
+joint,KMCPD,excluded,0 835 442 0,49/25540
+joint,KMDCP,excluded,0 1670 1675 888,5/4233
+joint,KMDPC,excluded,0 1670 1675 787,5/4132
+joint,KMPCD,excluded,0 835 393 0,49/24560
+joint,KMPDC,excluded,0 668 0 393,2/1061
+joint,KPCDM,possible,98 0 0 0 0 15 0 0 0,1/452
+joint,KPCMD,possible,0 0 0 48 0 7 0 0 0,1/220
+joint,KPDCM,possible,833 0 0 0 0 0 0 0 100,2/933
+joint,KPDMC,possible,0 0 51 0 16 0 0 0 0,1/335
+joint,KPMCD,possible,0 0 0 42 5 0 0 0 0,1/470
+joint,KPMDC,possible,2009 0 0 950 365 0 0 0 0,1/1662
+joint,MCDKP,excluded,951 1759 1414 0,59/41240
+joint,MCDPK,excluded,1670 883 888 0,5/3441
+joint,MCKDP,excluded,59 172 0 0,1/462
+joint,MCKPD,excluded,59 172 0 0,1/462
+joint,MCPDK,excluded,835 442 0 0,49/25540
+joint,MCPKD,excluded,835 442 0 0,49/25540
+joint,MDCKP,excluded,951 606 1414 0,59/29710
+joint,MDCPK,excluded,1670 1675 888 0,5/4233
+joint,MDKCP,excluded,751 606 0 202,13/15590
+joint,MDKPC,excluded,949 622 178 0,107/174900
+joint,MDPCK,excluded,1670 1675 787 0,5/4132
+joint,MDPKC,excluded,949 622 444 0,107/201500
+joint,MKCDP,excluded,555 0 251 0,237/161200
+joint,MKCPD,excluded,835 0 324 0,15/2318
+joint,MKDCP,excluded,835 0 0 324,15/2318
+joint,MKDPC,excluded,949 505 178 0,107/163200
+joint,MKPCD,excluded,239 108 0 0,3/694
+joint,MKPDC,excluded,239 108 0 0,3/694
+joint,MPCDK,excluded,835 393 0 0,49/24560
+joint,MPCKD,excluded,835 393 0 0,49/24560
+joint,MPDCK,excluded,668 0 393 0,2/1061
+joint,MPDKC,excluded,550 0 393 0,4/943
+joint,MPKCD,excluded,239 131 0 0,3/740
+joint,MPKDC,excluded,239 131 0 0,3/740
+joint,PCDKM,possible,2009 0 0 0 0 0 360 70 0,1/2439
+joint,PCDMK,excluded,0 251 0 555,237/161200
+joint,PCKDM,possible,539 0 0 0 0 0 120 0 0,1/659
+joint,PCKMD,possible,1617 0 0 1100 0 0 610 0 0,1/6654
+joint,PCMDK,excluded,0 808 1759 1414,59/39810
+joint,PCMKD,excluded,0 113 172 0,1/570
+joint,PDCKM,possible,686 0 0 0 0 0 120 25 0,1/1662
+joint,PDCMK,excluded,0 0 113 172,1/570
+joint,PDKCM,possible,49 0 0 0 0 0 0 0 5,1/216
+joint,PDKMC,possible,343 0 0 0 40 0 0 0 0,1/383
+joint,PDMCK,excluded,0 0 59 172,1/462
+joint,PDMKC,possible,1 0 0 0 0 0 0 0 0,1/49
+joint,PKCDM,possible,0 25 0 0 0 0 2 0 0,1/540
+joint,PKCMD,possible,0 0 0 5 0 0 1 0 0,1/240
+joint,PKDCM,possible,7 0 0 0 0 1 0 0 0,3/1120
+joint,PKDMC,possible,161 0 0 0 20 0 0 0 0,1/1267
+joint,PKMCD,possible,0 0 0 19 2 0 0 0 0,1/350
+joint,PKMDC,possible,0 0 0 10 0 1 0 0 0,1/220
+joint,PMCDK,excluded,0 951 1759 1414,59/41240
+joint,PMCKD,excluded,0 59 172 0,1/462
+joint,PMDCK,excluded,0 951 606 1414,59/29710
+joint,PMDKC,possible,0 0 0 140 9 0 0 0 0,2/745
+joint,PMKCD,excluded,0 555 0 251,237/161200
+joint,PMKDC,possible,0 0 0 40 3 0 0 0 0,1/430

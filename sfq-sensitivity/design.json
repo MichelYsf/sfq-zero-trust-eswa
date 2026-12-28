@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "source_commit": "fe518e194e8d16ca532046b2e426edb77ca5fa07",
+  "friction_units": ["milliseconds","failure_basis_points","hundredths_of_a_prompt_per_user_week","tenths_of_a_ticket_per_100_users_week"],
+  "baseline": [820,200,30,128],
+  "bounds": [[200,10000],[0,2000],[0,300],[0,200]],
+  "criterion_order": ["latency","failure","prompts","support","residual"],
+  "criterion_percent": [20,20,20,20,20],
+  "scenario_order": ["spray","theft","travel","legacy","aitm"],
+  "scenario_percent": [30,25,15,15,15],
+  "policies": [
+    {"id":"P","label":"Password only","add":[0,0,0,0],"mitigation_percent":[5,5,5,0,0]},
+    {"id":"M","label":"Risk-based MFA","add":[500,50,40,10],"mitigation_percent":[40,30,20,10,10]},
+    {"id":"D","label":"Device compliance","add":[200,30,20,8],"mitigation_percent":[20,15,10,30,15]},
+    {"id":"K","label":"Phishing-resistant MFA","add":[800,60,60,15],"mitigation_percent":[70,60,40,50,70]},
+    {"id":"C","label":"Combined controls","add":[1000,80,80,20],"mitigation_percent":[80,70,50,60,80]}
+  ],
+  "failure_multiplier_range": [1,100],
+  "grid_denominator": 20,
+  "sample_denominator": 1000,
+  "sample_size": 16384,
+  "seed_criteria": 250922663,
+  "seed_scenarios": 20261228,
+  "bisection_steps": 48
+}
