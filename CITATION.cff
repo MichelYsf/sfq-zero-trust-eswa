@@ -1,26 +1,31 @@
 cff-version: 1.2.0
-message: >
-  If you use the Security Friction Quotient (SFQ) code or data in your research,
-  please cite this work as described below.
-title: Security Friction Quotient for Zero Trust Identity Policy with Empirical Validation
-authors:
-  - given-names: Michel
-    family-names: Youssef
-    affiliation: Independent Researcher, Lebanon
-    orcid: https://orcid.org/0000-0000-0000-0000
-version: "1.0.0"
-date-released: 2025-11-26
+message: >-
+  Cite this software with the exact commit you used. The related preprint
+  has a separate DOI. See the README for the scope of the simulation.
 type: software
-repository-code: https://github.com/USER/sfq-zero-trust-eswa
-url: https://github.com/USER/sfq-zero-trust-eswa
+title: "Security Friction Quotient (SFQ) simulation software"
+authors:
+  - family-names: Youssef
+    given-names: Michel A.
+    affiliation: "Independent Researcher, Lebanon"
+    orcid: "https://orcid.org/0009-0000-0664-8228"
+version: "1.0.0"
+date-released: "2025-11-26"
+repository-code: "https://github.com/MichelYsf/sfq-zero-trust-eswa"
+url: "https://github.com/MichelYsf/sfq-zero-trust-eswa"
 license: MIT
 keywords:
   - Zero Trust
   - security metrics
   - multi-factor authentication
   - simulation
-notes: >
-  This repository accompanies the paper “Security Friction Quotient for Zero Trust
-  Identity Policy with Empirical Validation” submitted to Expert Systems With
-  Applications.  The simulation code is provided for reproducibility and further
-  research.
+references:
+  - type: generic
+    title: "Security Friction Quotient for Zero Trust Identity Policy with Empirical Validation"
+    authors:
+      - family-names: Youssef
+        given-names: Michel
+        orcid: "https://orcid.org/0009-0000-0664-8228"
+    year: 2025
+    doi: "10.48550/arXiv.2509.22663"
+    url: "https://arxiv.org/abs/2509.22663v1"

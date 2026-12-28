@@ -1,93 +1,53 @@
-# Security Friction Quotient (SFQ) – Zero Trust Identity Policy
+# Security Friction Quotient (SFQ) for Zero Trust identity policy
 
-This repository contains all of the code, configuration and documentation needed to reproduce the results in the paper:
+[Preprint v1](https://arxiv.org/abs/2509.22663v1) · [Paper DOI](https://doi.org/10.48550/arXiv.2509.22663) · [Author ORCID](https://orcid.org/0009-0000-0664-8228)
 
-> **Security Friction Quotient for Zero Trust Identity Policy with Empirical Validation**  
-> Michel Youssef, 2025 (submitted to *Expert Systems With Applications*)
+This repository contains a simplified Monte Carlo model for comparing identity policies. The model combines sign-in latency, the failure rate, additional prompts, helpdesk workload and a scenario-based measure of risk.
 
-The Security Friction Quotient (SFQ) is a simple yet powerful metric for comparing identity‑centric access control policies in Zero Trust architectures.  It combines five measurable dimensions—authentication latency, failure rate, multi‑factor authentication (MFA) prompt frequency, helpdesk workload and residual risk—into a single score in the range \([0,1]\).  Higher SFQ values correspond to greater overall “friction” (worse risk or usability), while lower values indicate smoother, safer authentication.
+## What this implementation measures
 
-## Summary for Non‑specialists
+**The default configuration does not reproduce Table 1 of v1.** The scripts can be used to inspect the public model. The original run records would be needed to establish the source of the manuscript values. The [earlier repository snapshot](https://github.com/MichelYsf/sfq-zero-trust-eswa/tree/fe518e194e8d16ca532046b2e426edb77ca5fa07) remains available.
 
-*Zero Trust* is an approach to enterprise security in which every access request is continuously verified.  Policies such as “password only”, “risk‑based MFA”, “device compliance required” and “phishing‑resistant passkeys” offer different trade‑offs between security and user convenience.  SFQ condenses these trade‑offs into a single number by measuring how often users struggle to sign in, how often support teams need to intervene and how much risk remains against common attack scenarios.  A lower SFQ means the policy is both secure and user friendly.
+- The calculator estimates residual risk R as the weighted sum of one minus each scenario’s mitigation effectiveness. The score uses **1 − R**. Holding the other inputs fixed, reducing R increases the score when the risk weight is positive. A lower score alone does not establish a safer policy.
+- The simulator uses a fixed median latency and perturbs four policy-level inputs. It does not generate user sign-in histories. Population size and the horizon do not control this loop.
+- Failure rates use fractions. The default noise scale of 0.10 means 10 percentage points. Several policy increments exceed the configured cap of 0.20 before clipping. The paper describes a different noise scale.
+- Each policy has 2,000 draws by default. The simulator combines scenarios before sampling. The displayed lower and upper bounds are empirical draw percentiles, despite the “CI” label. They do not give a bootstrap confidence interval for the mean.
+- The default generator is unseeded. Save the draw file and the commit identifier when comparing runs. The repository contains no individual deployment records.
 
-## Summary for Researchers
+## Run the public model
 
-The SFQ metric is defined as a weighted sum of normalized components:
+Use Python 3.9 or later in a clean environment. From the directory where you want to clone the project, run
 
-\[\mathrm{SFQ} = w_L \hat{L} + w_F \hat{F} + w_P \hat{P} + w_H \hat{H} + w_R (1 - \hat{R}),\]
+```bash
+git clone https://github.com/MichelYsf/sfq-zero-trust-eswa.git
+cd sfq-zero-trust-eswa
+python -m pip install -r requirements.txt
+python -m src.monte_carlo_sim
+```
 
-where \(\hat{L}, \hat{F}, \hat{P}, \hat{H}\) are the latency, failure, prompt and helpdesk metrics normalized to \([0,1]\), \(\hat{R}\) is the residual risk index, and the weights \(w_i\) sum to one.  Residual risk is calculated from attack scenarios (password spraying, credential theft, travel, legacy factors and adversary‑in‑the‑middle) with adjustable prevalence weights.  This repository contains a Monte Carlo simulation engine that synthesizes authentication traces for a cohort of 1 200 users over a 12‑week horizon, perturbs each component with noise and policy‑specific deltas, and computes SFQ with confidence intervals.  The provided notebooks reproduce the bar charts, rank‑stability and tornado diagrams in the manuscript.
+The last command writes one row per draw to `data/simulation_results.csv`. Copy an existing results file before rerunning. See the [analysis notes](notebooks/README.md) for an example that distinguishes full-order stability from pairwise agreement.
 
-## Repository Structure
-
-| Path | Purpose |
-|---|---|
-| `src/` | Python source code implementing SFQ computation (`sfq_calculator.py`), the Monte Carlo simulation (`monte_carlo_sim.py`) and machine‑readable policy definitions (`policy_definitions.yaml`). |
-| `data/` | Configuration for the simulation (`simulation_parameters.yaml`) and (optionally) aggregated simulation outputs. |
-| `notebooks/` | Jupyter notebooks for analysing simulation output and regenerating Figures 1–3. |
-| `figures/` | Static images used in the manuscript (included here for reference). |
-| `docs/` | Manuscript source files (e.g., LaTeX) or additional documentation. |
-| `LICENSE` | MIT licence for this repository. |
-| `CITATION.cff` | Citation metadata describing how to cite this work. |
-| `requirements.txt` | Python package dependencies. |
-| `.gitignore` | Standard Git ignore patterns for Python projects. |
-
-## Installation
-
-1. Ensure you have **Python 3.9** or later installed.
-2. Clone this repository:
-
-   ```bash
-   git clone https://github.com/USER/sfq-zero-trust-eswa.git
-   cd sfq-zero-trust-eswa
-   ```
-
-3. Install the required Python packages:
-
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-## How to Reproduce the Results
-
-1. **Configure the simulation.**  The file `data/simulation_parameters.yaml` defines the number of users, simulation horizon, baseline distributions, clamping ranges, noise parameters and scenario weights.  Policy deltas and scenario effectiveness values are defined in `src/policy_definitions.yaml`.  You can adjust these YAML files to explore different settings.
-
-2. **Run the Monte Carlo simulation.**  Execute the simulation script from the command line:
-
-   ```bash
-   python -m src.monte_carlo_sim
-   ```
-
-   This script will load the parameters, run the specified number of simulations for each policy and save a CSV file (e.g., `data/simulation_results.csv`) containing per‑run metrics and SFQ scores.  It will also print a summary table with mean SFQ and confidence intervals.
-
-3. **Reproduce figures and tables.**  Start a Jupyter notebook server and open the notebook provided in `notebooks/reproduce_figures.ipynb`.  The notebook contains code cells to:
-
-   - Read the simulation results CSV.
-   - Compute aggregated statistics and effect sizes.
-   - Plot **Figure 1** (SFQ by policy with 95 % CI), **Figure 2** (rank stability under Dirichlet weight draws) and **Figure 3** (tornado analysis of component sensitivity).
-
-   Alternatively, you can adapt the code in the notebook to your own analysis scripts.
-
-## Limitations and Notes
-
-- The synthetic data generated here reflects general enterprise patterns (e.g., sign‑in frequency, latency distribution) and relies on assumed noise parameters.  Actual environments may differ substantially.
-- Residual risk estimates are based on high‑level effectiveness assumptions; they should be refined when better empirical data is available.
-- Equal weights (\(w_i = 0.2\)) are used by default.  Sensitivity analysis under varying weights is included in the notebook.
+| Resource | Contents |
+| --- | --- |
+| [Calculator](src/sfq_calculator.py) | Clipping, normalization, scenario weighting and the score |
+| [Simulator](src/monte_carlo_sim.py) | Policy draws and summary statistics |
+| [Policy inputs](src/policy_definitions.yaml) | Additive changes and assumed mitigation effectiveness |
+| [Parameters](data/simulation_parameters.yaml) | Baselines, bounds, noise and weights |
+| [Figures](figures/) and [manuscript files](docs/) | Historical materials, separate from new simulation output |
 
 ## Citation
 
-If you use this code or reproduce results from the paper, please cite it as follows:
+Use [CITATION.cff](CITATION.cff) for the software and record the commit used. Cite the preprint separately under its published byline.
 
-```
-@article{youssef2025sfq,
-  author  = {Michel Youssef},
-  title   = {Security Friction Quotient for Zero Trust Identity Policy with Empirical Validation},
-  year    = {2025},
-  journal = {Expert Systems With Applications},
-  note    = {Submitted},
-  url     = {https://github.com/USER/sfq-zero-trust-eswa}
+```bibtex
+@misc{youssef2025sfq,
+  author        = {Michel Youssef},
+  title         = {Security Friction Quotient for Zero Trust Identity Policy with Empirical Validation},
+  year          = {2025},
+  eprint        = {2509.22663},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CR},
+  doi           = {10.48550/arXiv.2509.22663},
+  url           = {https://arxiv.org/abs/2509.22663}
 }
 ```
-
-More formal citation metadata is available in the `CITATION.cff` file.
